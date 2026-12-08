@@ -38,4 +38,4 @@ The Arduino code is in [smart_dustbin.ino](smart_dustbin.ino).
 
 ## Author
 **Mondi Harika**
-B.Tech ECE, Avanthi Institute of Engineering and Technology
+B.Tech in ECE, Avanthi Institute of Engineering and Technology
