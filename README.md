@@ -18,10 +18,10 @@ Touching a dustbin lid spreads germs. This project opens the lid automatically w
 4. After a short delay, the lid closes again.
 
 ## Simulation
-- Tinkercad Circuit: [Click here to view](PASTE-YOUR-TINKERCAD-LINK-HERE)
+- Tinkercad Circuit: [Click here to view](https://www.tinkercad.com/things/hCaqy0euKBw-smart-dustbin)
 
 ## Circuit Diagram
-![Circuit](PASTE-IMAGE-FILE-NAME-HERE)
+![Circuit](image_2026-12-08_143350180.png)
 
 ## Code
 The Arduino code is in [smart_dustbin.ino](smart_dustbin.ino).
